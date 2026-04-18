@@ -1,4 +1,4 @@
-# How the Dock Scheduler Works — One-Pager for Business
+# How the Dock Scheduler Works
 
 **What it does:** Given a list of trucks expected during a day and a set of dock doors, it decides which truck goes to which dock at which time — automatically, in seconds — and adjusts when reality shifts.
 
